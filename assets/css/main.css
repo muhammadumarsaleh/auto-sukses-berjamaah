@@ -173,7 +173,7 @@ h6 {
 .header .btn-getstarted,
 .header .btn-getstarted:focus {
   color: var(--contrast-color);
-  background: #204d14;
+  background: #d33d3b;
   font-size: 14px;
   padding: 8px 26px;
   margin: 0;
